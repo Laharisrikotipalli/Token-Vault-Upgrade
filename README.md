@@ -108,6 +108,7 @@ Run tests:
 
 ```bash
 npx hardhat test
+```
 Expected result:
 
 15 passing
