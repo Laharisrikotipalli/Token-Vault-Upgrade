@@ -1,0 +1,59 @@
+# Node modules
+node_modules/
+
+# Hardhat files
+artifacts/
+cache/
+typechain/
+coverage/
+coverage.json/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Hardhat local network data
+hardhat-network/
+
+# Ignition deployments (if used)
+ignition/
+
+# Test reports
+test-results/
+
+# Temporary files
+tmp/
+temp/
+
+# Build outputs
+dist/
+build/
+
+# Personal access tokens or secrets
+secrets.json
+
+# Solidity coverage
+.solcover.js
+
+# Foundry (if ever used)
+out/
+broadcast/
